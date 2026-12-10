@@ -64,7 +64,7 @@ For a history of what became of the idea, see the report [The Long Convergence: 
 ## Related papers (Carlos Baquero and co-authors)
 
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). State-based CRDTs that ship small deltas instead of full states.
-- [An optimized conflict-free replicated set](https://arxiv.org/abs/1210.3368). An efficient add-wins observed-remove set.
+- [An optimized conflict-free replicated set]({{ '/papers/optimized-conflict-free-replicated-set/' | relative_url }}). An efficient add-wins observed-remove set.
 - [Efficient Synchronization of State-based CRDTs](https://arxiv.org/abs/1803.02750). ICDE 2019.
-- [Pure Operation-Based Replicated Data Types](https://arxiv.org/abs/1710.04469).
+- [Making Operation-Based CRDTs Operation-Based]({{ '/papers/making-operation-based-crdts-operation-based/' | relative_url }}). DAIS 2014; extended as [Pure Operation-Based Replicated Data Types](https://arxiv.org/abs/1710.04469).
 - [Conflict-free Replicated Data Types (encyclopedia entry)](https://arxiv.org/abs/1805.06358). Encyclopedia of Big Data Technologies, 2018.

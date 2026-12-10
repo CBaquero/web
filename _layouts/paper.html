@@ -3,15 +3,15 @@ layout: default
 ---
 <p><strong>{{ page.authors | join: ", " }}</strong><br>
 {% if page.venue_type == "preprint" -%}
-Preprint, <em>{{ page.venue }}</em>, {{ page.year }}.
+{{ page.report_type | default: "Preprint" }}, <em>{{ page.venue }}</em>, {{ page.year }}.
 {%- elsif page.venue_type == "journal" -%}
-<em>{{ page.venue }}</em>{% if page.volume %} {{ page.volume }}{% endif %}{% if page.issue %}({{ page.issue }}){% endif %}, pp. {{ page.firstpage }}–{{ page.lastpage }}, {{ page.year }}. {{ page.publisher }}.
+<em>{{ page.venue }}</em>{% if page.volume %} {{ page.volume }}{% endif %}{% if page.issue %}({{ page.issue }}){% endif %}{% if page.firstpage %}, pp. {{ page.firstpage }}–{{ page.lastpage }}{% endif %}, {{ page.year }}. {{ page.publisher }}.
 {%- else -%}
 In <em>{{ page.venue }}</em>{% if page.series %}, {{ page.series }}{% endif %}, pp. {{ page.firstpage }}–{{ page.lastpage }}, {{ page.year }}. {{ page.publisher }}.
 {%- endif %}<br>
-DOI: <a href="https://doi.org/{{ page.doi }}">{{ page.doi }}</a></p>
+{% if page.doi %}DOI: <a href="https://doi.org/{{ page.doi }}">{{ page.doi }}</a>{% else %}Publisher page: <a href="{{ page.publisher_url }}">{{ page.publisher_url }}</a>{% endif %}</p>
 
-<p><a href="{{ page.pdf | relative_url }}"><strong>Download PDF</strong></a> — {{ page.pdf_version }}
+<p>{% if page.pdf %}<a href="{{ page.pdf | relative_url }}"><strong>Download PDF</strong></a> — {{ page.pdf_version }}{% elsif page.open_copy_url %}<a href="{{ page.open_copy_url }}"><strong>Open copy</strong></a> — {{ page.open_copy_label }}{% endif %}
 {% for l in page.other_versions %}<br><a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
 
 <h2>{{ page.abstract_heading | default: "Abstract" }}</h2>
@@ -24,11 +24,11 @@ DOI: <a href="https://doi.org/{{ page.doi }}">{{ page.doi }}</a></p>
 {% if page.venue_type == "preprint" -%}
 <em>{{ page.venue }}</em>, {{ page.year }}.
 {%- elsif page.venue_type == "journal" -%}
-<em>{{ page.venue }}</em>{% if page.volume %}, {{ page.volume }}{% endif %}{% if page.issue %}({{ page.issue }}){% endif %}:{{ page.firstpage }}–{{ page.lastpage }}, {{ page.year }}.
+<em>{{ page.venue }}</em>{% if page.volume %}, {{ page.volume }}{% endif %}{% if page.issue %}({{ page.issue }}){% endif %}{% if page.firstpage %}:{{ page.firstpage }}–{{ page.lastpage }}{% endif %}, {{ page.year }}.
 {%- else -%}
 In <em>{{ page.venue }}</em>{% if page.series %}, {{ page.series }}{% endif %}, pages {{ page.firstpage }}–{{ page.lastpage }}. {{ page.publisher }}, {{ page.year }}.
 {%- endif %}
-<a href="https://doi.org/{{ page.doi }}">https://doi.org/{{ page.doi }}</a></p>
+{% if page.doi %}<a href="https://doi.org/{{ page.doi }}">https://doi.org/{{ page.doi }}</a>{% else %}<a href="{{ page.publisher_url }}">{{ page.publisher_url }}</a>{% endif %}</p>
 
 <pre><code>{{ page.bibtex | strip | escape }}</code></pre>
 

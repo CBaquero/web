@@ -4,7 +4,7 @@
 {% include head-custom-google-analytics.html %}
 
 {% if page.layout == "paper" %}
-{%- assign abs_pdf = page.pdf | absolute_url -%}
+{%- if page.pdf %}{% assign abs_pdf = page.pdf | absolute_url %}{% endif -%}
 <!-- Bibliographic metadata for Google Scholar and other indexers (Highwire Press tags) -->
 <meta name="citation_title" content="{{ page.title | escape }}">
 {% for a in page.authors %}<meta name="citation_author" content="{{ a | escape }}">
@@ -25,8 +25,8 @@
 {% if page.firstpage %}<meta name="citation_firstpage" content="{{ page.firstpage }}">
 <meta name="citation_lastpage" content="{{ page.lastpage }}">{% endif %}
 <meta name="citation_publisher" content="{{ page.publisher | escape }}">
-<meta name="citation_doi" content="{{ page.doi }}">
-<meta name="citation_pdf_url" content="{{ abs_pdf }}">
+{% if page.doi %}<meta name="citation_doi" content="{{ page.doi }}">{% endif %}
+{% if page.pdf %}<meta name="citation_pdf_url" content="{{ abs_pdf }}">{% endif %}
 <meta name="citation_abstract_html_url" content="{{ page.url | absolute_url }}">
 {% if page.keywords %}<meta name="citation_keywords" content="{{ page.keywords | join: '; ' | escape }}">{% endif %}
 
@@ -42,13 +42,13 @@
   {% unless page.venue_type == "preprint" %}"isPartOf": {"@type": {% if page.venue_type == "journal" %}"Periodical"{% else %}"Book"{% endif %}, "name": {{ page.venue | jsonify }}},{% endunless %}
   "publisher": {"@type": "Organization", "name": {{ page.publisher | jsonify }}},
   {% if page.firstpage %}"pagination": {{ page.firstpage | append: "-" | append: page.lastpage | jsonify }},{% endif %}
-  "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ page.doi | jsonify }}},
-  "sameAs": {{ "https://doi.org/" | append: page.doi | jsonify }},
+  {% if page.doi %}"identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ page.doi | jsonify }}},
+  "sameAs": {{ "https://doi.org/" | append: page.doi | jsonify }},{% elsif page.publisher_url %}"sameAs": {{ page.publisher_url | jsonify }},{% endif %}
   "url": {{ page.url | absolute_url | jsonify }},
   {% unless page.abstract_heading %}"abstract": {{ page.abstract | strip | jsonify }},{% endunless %}
   "description": {{ page.description | jsonify }},
-  "keywords": {{ page.keywords | join: ", " | jsonify }},
-  "associatedMedia": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": {{ abs_pdf | jsonify }}, "description": {{ page.pdf_version | jsonify }}}
+  "keywords": {{ page.keywords | join: ", " | jsonify }}{% if page.pdf %},
+  "associatedMedia": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": {{ abs_pdf | jsonify }}, "description": {{ page.pdf_version | jsonify }}}{% endif %}
 }
 </script>
 {% endif %}

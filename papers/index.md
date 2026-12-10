@@ -3,7 +3,7 @@ title: "Papers: summaries and open copies"
 description: "Carlos Baquero — papers with plain-language summaries, citation data and freely shareable PDFs"
 ---
 
-Each page below gives the full citation and DOI, the abstract, a plain-language summary, the concepts the paper is the right citation for, where the work is used in practice, BibTeX, and a PDF that can be shared freely (author preprint or accepted manuscript).
+Each page below gives the full citation and DOI, the abstract, a plain-language summary, the concepts the paper is the right citation for, where the work is used in practice, BibTeX, and a PDF that can be shared freely (author preprint or accepted manuscript) or, where the publisher does not allow that, a link to an open copy elsewhere.
 
 {% assign papers = site.pages | where: "layout", "paper" | sort: "year" | reverse %}
 {% for p in papers %}

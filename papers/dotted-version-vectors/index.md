@@ -67,5 +67,6 @@ For the original description of DVV (2010), you can also cite the technical repo
 
 - [Interval Tree Clocks: A Logical Clock for Dynamic Systems]({{ '/papers/interval-tree-clocks/' | relative_url }}). OPODIS 2008.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). Uses dots and causal contexts to build optimized CRDTs.
-- [DottedDB: Anti-Entropy without Merkle Trees, Deletes without Tombstones](https://doi.org/10.1109/SRDS.2017.28). SRDS 2017.
-- [Why Logical Clocks are Easy](https://doi.org/10.1145/2890782). Communications of the ACM, 2016.
+- [Concise Server-Wide Causality Management for Eventually Consistent Data Stores]({{ '/papers/concise-server-wide-causality-management/' | relative_url }}). DAIS 2015, server-wide clocks that build on DVV.
+- [DottedDB: Anti-Entropy without Merkle Trees, Deletes without Tombstones]({{ '/papers/dotteddb/' | relative_url }}). SRDS 2017.
+- [Why Logical Clocks are Easy]({{ '/papers/why-logical-clocks-are-easy/' | relative_url }}). Communications of the ACM, 2016.

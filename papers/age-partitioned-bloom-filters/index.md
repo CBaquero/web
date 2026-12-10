@@ -60,4 +60,4 @@ The paper also proposes **probability-weighted slack**, a refinement of the slac
 ## Related papers (Carlos Baquero and co-authors)
 
 - [Scalable Bloom Filters]({{ '/papers/scalable-bloom-filters/' | relative_url }}). Information Processing Letters 2007.
-- [Time-limited Bloom Filter](https://doi.org/10.1145/3555776.3577791). Rodrigues, Shtul, Baquero, Almeida. ACM SAC 2023, a follow-up for time-based windows ([arXiv:2306.06742](https://arxiv.org/abs/2306.06742)).
+- [Time-limited Bloom Filter]({{ '/papers/time-limited-bloom-filter/' | relative_url }}). Rodrigues, Shtul, Baquero, Almeida. ACM SAC 2023, a follow-up for time-based windows.
