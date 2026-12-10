@@ -10,7 +10,11 @@
 {% for a in page.authors %}<meta name="citation_author" content="{{ a | escape }}">
 {% endfor -%}
 <meta name="citation_publication_date" content="{{ page.pub_date }}">
-{% if page.venue_type == "journal" -%}
+{% if page.venue_type == "preprint" -%}
+<meta name="citation_technical_report_institution" content="{{ page.publisher | escape }}">
+{% if page.report_number %}<meta name="citation_technical_report_number" content="{{ page.report_number | escape }}">{% endif %}
+{% if page.arxiv_id %}<meta name="citation_arxiv_id" content="{{ page.arxiv_id }}">{% endif %}
+{% elsif page.venue_type == "journal" -%}
 <meta name="citation_journal_title" content="{{ page.venue | escape }}">
 {% else -%}
 <meta name="citation_conference_title" content="{{ page.venue | escape }}">
@@ -18,8 +22,8 @@
 {% endif -%}
 {% if page.volume %}<meta name="citation_volume" content="{{ page.volume }}">{% endif %}
 {% if page.issue %}<meta name="citation_issue" content="{{ page.issue }}">{% endif %}
-<meta name="citation_firstpage" content="{{ page.firstpage }}">
-<meta name="citation_lastpage" content="{{ page.lastpage }}">
+{% if page.firstpage %}<meta name="citation_firstpage" content="{{ page.firstpage }}">
+<meta name="citation_lastpage" content="{{ page.lastpage }}">{% endif %}
 <meta name="citation_publisher" content="{{ page.publisher | escape }}">
 <meta name="citation_doi" content="{{ page.doi }}">
 <meta name="citation_pdf_url" content="{{ abs_pdf }}">
@@ -35,13 +39,13 @@
   "name": {{ page.title | jsonify }},
   "author": [{% for a in page.authors %}{"@type": "Person", "name": {{ a | jsonify }}}{% unless forloop.last %}, {% endunless %}{% endfor %}],
   "datePublished": {{ page.year | append: "" | jsonify }},
-  "isPartOf": {"@type": {% if page.venue_type == "journal" %}"Periodical"{% else %}"Book"{% endif %}, "name": {{ page.venue | jsonify }}},
+  {% unless page.venue_type == "preprint" %}"isPartOf": {"@type": {% if page.venue_type == "journal" %}"Periodical"{% else %}"Book"{% endif %}, "name": {{ page.venue | jsonify }}},{% endunless %}
   "publisher": {"@type": "Organization", "name": {{ page.publisher | jsonify }}},
-  "pagination": {{ page.firstpage | append: "-" | append: page.lastpage | jsonify }},
+  {% if page.firstpage %}"pagination": {{ page.firstpage | append: "-" | append: page.lastpage | jsonify }},{% endif %}
   "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ page.doi | jsonify }}},
   "sameAs": {{ "https://doi.org/" | append: page.doi | jsonify }},
   "url": {{ page.url | absolute_url | jsonify }},
-  "abstract": {{ page.abstract | strip | jsonify }},
+  {% unless page.abstract_heading %}"abstract": {{ page.abstract | strip | jsonify }},{% endunless %}
   "description": {{ page.description | jsonify }},
   "keywords": {{ page.keywords | join: ", " | jsonify }},
   "associatedMedia": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": {{ abs_pdf | jsonify }}, "description": {{ page.pdf_version | jsonify }}}

@@ -60,6 +60,6 @@ Scalable Bloom filters are widely implemented. Examples:
 
 ## Related papers (Carlos Baquero and co-authors)
 
-- [Age-Partitioned Bloom Filters](https://arxiv.org/abs/2001.03147). Bloom filters over sliding windows of a data stream.
+- [Age-Partitioned Bloom Filters]({{ '/papers/age-partitioned-bloom-filters/' | relative_url }}). Bloom filters over sliding windows of a data stream.
 - [Time-limited Bloom Filter](https://arxiv.org/abs/2306.06742). Membership with time-based expiry.
 - [Rateless Bloom Filters: Set Reconciliation for Divergent Replicas with Variable-Sized Elements](https://arxiv.org/abs/2510.27614).

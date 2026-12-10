@@ -2,7 +2,9 @@
 layout: default
 ---
 <p><strong>{{ page.authors | join: ", " }}</strong><br>
-{% if page.venue_type == "journal" -%}
+{% if page.venue_type == "preprint" -%}
+Preprint, <em>{{ page.venue }}</em>, {{ page.year }}.
+{%- elsif page.venue_type == "journal" -%}
 <em>{{ page.venue }}</em>{% if page.volume %} {{ page.volume }}{% endif %}{% if page.issue %}({{ page.issue }}){% endif %}, pp. {{ page.firstpage }}–{{ page.lastpage }}, {{ page.year }}. {{ page.publisher }}.
 {%- else -%}
 In <em>{{ page.venue }}</em>{% if page.series %}, {{ page.series }}{% endif %}, pp. {{ page.firstpage }}–{{ page.lastpage }}, {{ page.year }}. {{ page.publisher }}.
@@ -12,14 +14,16 @@ DOI: <a href="https://doi.org/{{ page.doi }}">{{ page.doi }}</a></p>
 <p><a href="{{ page.pdf | relative_url }}"><strong>Download PDF</strong></a> — {{ page.pdf_version }}
 {% for l in page.other_versions %}<br><a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
 
-<h2>Abstract</h2>
+<h2>{{ page.abstract_heading | default: "Abstract" }}</h2>
 {{ page.abstract | markdownify }}
 
 {{ content }}
 
 <h2>How to cite</h2>
 <p>{{ page.authors | join: ", " }}. {{ page.title }}.
-{% if page.venue_type == "journal" -%}
+{% if page.venue_type == "preprint" -%}
+<em>{{ page.venue }}</em>, {{ page.year }}.
+{%- elsif page.venue_type == "journal" -%}
 <em>{{ page.venue }}</em>{% if page.volume %}, {{ page.volume }}{% endif %}{% if page.issue %}({{ page.issue }}){% endif %}:{{ page.firstpage }}–{{ page.lastpage }}, {{ page.year }}.
 {%- else -%}
 In <em>{{ page.venue }}</em>{% if page.series %}, {{ page.series }}{% endif %}, pages {{ page.firstpage }}–{{ page.lastpage }}. {{ page.publisher }}, {{ page.year }}.
