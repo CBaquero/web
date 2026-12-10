@@ -53,7 +53,7 @@ CRDT **maps**, as in Riak, let applications compose replicated objects: keys map
 
 ## Related papers (Carlos Baquero and co-authors)
 
-- [Compact Resettable Counters through Causal Stability](https://doi.org/10.1145/3064889.3064892). Younes, Almeida, Baquero. PaPoC 2017, a follow-up.
+- [Compact Resettable Counters through Causal Stability]({{ '/papers/compact-resettable-counters/' | relative_url }}). Younes, Almeida, Baquero. PaPoC 2017, a follow-up.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). JPDC 2018, which develops dot stores, causal contexts and composable maps.
 - [Scalable Eventually Consistent Counters over Unreliable Networks]({{ '/papers/scalable-eventually-consistent-counters/' | relative_url }}). Distributed Computing 2019.
 - [Composition in State-based Replicated Data Types]({{ '/papers/composition-state-based-replicated-data-types/' | relative_url }}). Bulletin of the EATCS 2017.

@@ -62,4 +62,6 @@ The paper proves correctness and evaluates scalability with discrete-event simul
 
 - [Conflict-Free Replicated Data Types]({{ '/papers/conflict-free-replicated-data-types/' | relative_url }}). SSS 2011.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). JPDC 2018.
+- [Exactly-Once Quantity Transfer]({{ '/papers/exactly-once-quantity-transfer/' | relative_url }}). SRDS Workshops 2015, which generalizes the handoff idea to transfers of any splittable quantity.
+- [Borrowing an Identity for a Distributed Counter]({{ '/papers/borrowing-identity-distributed-counter/' | relative_url }}). PaPoC 2017, a simpler two-layer alternative for retiring transient nodes.
 - [Interval Tree Clocks]({{ '/papers/interval-tree-clocks/' | relative_url }}). OPODIS 2008, another approach to managing identities in dynamic systems.

@@ -54,9 +54,15 @@ The [extended version](https://arxiv.org/abs/1710.04469), "Pure Operation-Based 
 - The **PO-Log** (partially ordered log of operations) as the state of op-based CRDTs, with **semantic compaction** through an obsolescence relation.
 - Using **causal stability** to strip causality metadata and keep compact replica state in operation-based replication.
 
+## Use in practice
+
+- **CloudI**: the [`cloudi_crdt`](https://github.com/CloudI/CloudI/blob/develop/src/lib/cloudi_core/src/cloudi_crdt.erl) module in CloudI's core library is a POLog CRDT for replicating state among CloudI service processes. Its documentation cites the extended version of this paper ([Pure Operation-Based Replicated Data Types](https://arxiv.org/abs/1710.04469)) and the Redis integration paper below.
+
 ## Related papers (Carlos Baquero and co-authors)
 
 - [Conflict-Free Replicated Data Types]({{ '/papers/conflict-free-replicated-data-types/' | relative_url }}). SSS 2011.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). JPDC 2018, the state-based counterpart for small messages.
 - [An Optimized Conflict-free Replicated Set]({{ '/papers/optimized-conflict-free-replicated-set/' | relative_url }}). INRIA RR-8083, 2012.
 - [Dotted Version Vectors]({{ '/papers/dotted-version-vectors/' | relative_url }}). DAIS 2014, same proceedings.
+- [Integration Challenges of Pure Operation-based CRDTs in Redis]({{ '/papers/pure-op-based-crdts-redis/' | relative_url }}). PMLDC 2016, an implementation of the model in Redis.
+- [Compact Resettable Counters through Causal Stability]({{ '/papers/compact-resettable-counters/' | relative_url }}). PaPoC 2017, a resettable counter in the pure op-based model.

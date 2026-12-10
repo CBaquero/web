@@ -62,6 +62,7 @@ The article argues that a simple mental image, causal histories, is the right la
 
 - [Scalable and Accurate Causality Tracking for Eventually Consistent Stores]({{ '/papers/dotted-version-vectors/' | relative_url }}). DAIS 2014, the full treatment of dotted version vectors.
 - [Interval Tree Clocks: A Logical Clock for Dynamic Systems]({{ '/papers/interval-tree-clocks/' | relative_url }}). OPODIS 2008.
+- [Worlds of Events: Deduction with Partial Knowledge about Causality]({{ '/papers/worlds-of-events/' | relative_url }}). ICE 2016 (EPTCS), on reasoning with partial causality information.
 - [Causality is Graphically Simple](https://arxiv.org/abs/2012.09086).
 - [Version Vectors are not Vector Clocks](https://haslab.wordpress.com/2011/07/08/version-vectors-are-not-vector-clocks/). HASLab blog post, 2011.
 

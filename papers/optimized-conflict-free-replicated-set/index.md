@@ -62,9 +62,11 @@ The state size drops to **O(|elements| · n + n)** for *n* replicas, and to O(|e
 
 - **Riak**: Basho's [riak_dt](https://github.com/basho/riak_dt/blob/develop/src/riak_dt_orswot.erl) library implements `riak_dt_orswot`, a tombstone-less observed-remove set, and cites this paper as a reference. Riak KV uses `riak_dt_orswot` as its [set data type](https://github.com/basho/riak_kv/blob/develop/include/riak_kv_types.hrl).
 - **Akka Distributed Data**: Akka's [`ORSet`](https://github.com/akka/akka/blob/main/akka-distributed-data/src/main/scala/akka/cluster/ddata/ORSet.scala) says its design is the one described in this paper, with the implementation inspired by `riak_dt_orswot`. The same `ORSet` and reference are in [Apache Pekko](https://github.com/apache/pekko/blob/main/distributed-data/src/main/scala/org/apache/pekko/cluster/ddata/ORSet.scala), the open-source fork of Akka.
+- **Collabs**: the [Collabs](https://github.com/composablesys/collabs) collaborative-data library implements `CValueSet` as an add-wins (observed-remove) set, and its [algorithms page](https://github.com/composablesys/collabs/blob/master/docs/src/further_info/algorithms.md) cites this report for it.
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Eventually Consistent Register Revisited]({{ '/papers/eventually-consistent-register-revisited/' | relative_url }}). PaPoC 2016, which applies the same compact causality metadata to registers.
 - [Conflict-Free Replicated Data Types]({{ '/papers/conflict-free-replicated-data-types/' | relative_url }}). SSS 2011.
 - [Brief Announcement: Semantics of Eventually Consistent Replicated Sets](https://doi.org/10.1007/978-3-642-33651-5_48). DISC 2012.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). JPDC 2018, which generalizes the tombstone-free design with dot stores and causal contexts.

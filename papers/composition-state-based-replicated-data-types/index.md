@@ -51,5 +51,6 @@ Most of the lattice constructions are standard order theory. The contribution is
 
 - [Conflict-Free Replicated Data Types]({{ '/papers/conflict-free-replicated-data-types/' | relative_url }}). SSS 2011.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). JPDC 2018.
+- [The Single-Writer Principle in CRDT Composition]({{ '/papers/single-writer-principle-crdt-composition/' | relative_url }}). PMLDC 2017, a composition built on lexicographic products.
 - [Efficient Synchronization of State-based CRDTs]({{ '/papers/efficient-synchronization-state-based-crdts/' | relative_url }}). ICDE 2019.
 - [Conflict-Free Replicated Data Types (CRDTs), Encyclopedia of Big Data Technologies]({{ '/papers/crdts-encyclopedia-entry/' | relative_url }}). 2019.
