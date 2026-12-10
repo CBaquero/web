@@ -25,7 +25,7 @@ Past:
 
 ## Publications
 
-Some selected publications:
+Some selected publications. Papers marked "Summary and PDF" have a [page](papers/) with a plain-language summary, citation data and an open copy.
 
 * [Distributed Generalized Linear Models: A Privacy-Preserving Approach](https://link.springer.com/article/10.1007/s00180-025-01673-8). Daniel Tinoco, Carlos Baquero, Raquel Menezes. Springer Computational Statistics. Outubro 2025.
 * [Using survey data to estimate the impact of the omicron variant on vaccine efficacy against COVID-19 infection](https://www.nature.com/articles/s41598-023-27951-3). Jesús Rufino et al. (Nature) Scientific Reports. Jan 2023. 
@@ -33,13 +33,13 @@ Some selected publications:
 * [Picking publication targets](https://dl.acm.org/doi/10.1145/3510545). Carlos Baquero. Communications of the ACM. March 2022.
 * [Efficient Replication via Timestamp Stability](https://doi.org/10.1145/3447786.3456236). Vitor Enes, Carlos Baquero, Alexey Gotsman, Pierre Sutra. EuroSys, 2021.
 * [Efficient Synchronization of State-based CRDTs](https://doi.org/10.1109/ICDE.2019.00022). Vitor Enes, Paulo Sérgio Almeida, Carlos Baquero, João Leitão. Proceedings of the 35th IEEE International Conference on Data Engineering, ICDE 2019.
-* [Delta state replicated data types](https://doi.org/10.1016/j.jpdc.2017.08.003). Paulo Sérgio Almeida, Ali Shoker, Carlos Baquero. Elsevier. Journal of Parallel and Distributed Computing. Volume 111. January 2018.
+* [Delta state replicated data types](https://doi.org/10.1016/j.jpdc.2017.08.003). Paulo Sérgio Almeida, Ali Shoker, Carlos Baquero. Elsevier. Journal of Parallel and Distributed Computing. Volume 111. January 2018. [Summary and PDF](papers/delta-state-crdts/)
 * [Why Logical Clocks are Easy](https://doi.org/10.1145/2890782). Carlos Baquero and Nuno Preguiça. 2016. Communications of the ACM 59, 4 (March 2016), 43-47.
 * [A Survey of Distributed Data Aggregation Algorithms](https://doi.org/10.1109/COMST.2014.2354398). Paulo Jesus, Carlos Baquero, Paulo Sérgio Almeida. IEEE Communications Surveys and Tutorials. 2015.
 * [Flow updating: Fault-tolerant aggregation for dynamic networks](https://doi.org/10.1016/j.jpdc.2015.02.003). Paulo Jesus, Carlos Baquero, Paulo Sérgio Almeida. Journal of Parallel and Distributed Computing, Volume 78, April 2015.
 * [Extrema propagation: Fast distributed estimation of sums and network sizes](https://doi.org/10.1109/TPDS.2011.209). Carlos Baquero, Paulo Sérgio Almeida, Raquel Menezes, Paulo Jesus. IEEE Transactions on Parallel and Distributed Systems. Volume 23, Issue 4. 2012.
-* [Conflict-Free Replicated Data Types](https://doi.org/10.1007/978-3-642-24550-3_29). Marc Shapiro, Nuno M. Preguiça, Carlos Baquero, Marek Zawirski. Stabilization, Safety, and Security of Distributed Systems. LNCS, Springer Verlag, 2011. [Audio Podcast](audio/CRDTsSSS.wav)
-* [Scalable Bloom Filters](https://doi.org/10.1016/j.ipl.2006.10.007). Paulo Sérgio Almeida, Carlos Baquero, Nuno Preguiça, David Hutchison. Information Processing Letters. Volume 101, Issue 6. Pages 255-261. 2007. [Audio Podcast](audio/ScalableBloomFilters.wav)
+* [Conflict-Free Replicated Data Types](https://doi.org/10.1007/978-3-642-24550-3_29). Marc Shapiro, Nuno M. Preguiça, Carlos Baquero, Marek Zawirski. Stabilization, Safety, and Security of Distributed Systems. LNCS, Springer Verlag, 2011. [Summary and PDF](papers/conflict-free-replicated-data-types/) [Audio Podcast](audio/CRDTsSSS.wav)
+* [Scalable Bloom Filters](https://doi.org/10.1016/j.ipl.2006.10.007). Paulo Sérgio Almeida, Carlos Baquero, Nuno Preguiça, David Hutchison. Information Processing Letters. Volume 101, Issue 6. Pages 255-261. 2007. [Summary and PDF](papers/scalable-bloom-filters/) [Audio Podcast](audio/ScalableBloomFilters.wav)
 
 For a full list of papers check my [Google Scholar](https://scholar.google.com/citations?user=NAUDTpMAAAAJ&hl=en).
 
