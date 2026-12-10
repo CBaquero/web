@@ -45,6 +45,9 @@ For a full list of papers check my [Google Scholar](https://scholar.google.com/c
 
 ## Blog posts
 
+* [The Septuagint Effect](https://cacm.acm.org/blogcacm/the-septuagint-effect/). November 2026, BLOG@CACM.
+* [When Science Goes Agentic](https://cacm.acm.org/blogcacm/when-science-goes-agentic/). March 2026, BLOG@CACM. Also in [Communications of the ACM](https://doi.org/10.1145/3807960), July 2026.
+* [The Patterns of Research Excellence](https://cacm.acm.org/blogcacm/the-patterns-of-research-excellence/). January 2026, BLOG@CACM.
 * [The Last Solo Programmers](https://cacm.acm.org/blogcacm/the-last-solo-programmers/). April 2025, BLOG@CACM.
 * [The Rise of BlueSky](https://cacm.acm.org/blogcacm/the-rise-of-bluesky/). November 2024, BLOG@CACM.
 * [The Energy Footprint of Humans and Large Language Models](https://cacm.acm.org/blogcacm/the-energy-footprint-of-humans-and-large-language-models/). June 2024, BLOG@CACM.  [Audio Podcast](audio/LLMEnergy.wav)
