@@ -59,5 +59,6 @@ The paper also proposes **probability-weighted slack**, a refinement of the slac
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Probabilistic Causal Contexts for Scalable CRDTs]({{ '/papers/probabilistic-causal-contexts/' | relative_url }}). PaPoC 2023, which uses Age-Partitioned Bloom Filters as CRDT causal contexts.
 - [Scalable Bloom Filters]({{ '/papers/scalable-bloom-filters/' | relative_url }}). Information Processing Letters 2007.
 - [Time-limited Bloom Filter]({{ '/papers/time-limited-bloom-filter/' | relative_url }}). Rodrigues, Shtul, Baquero, Almeida. ACM SAC 2023, a follow-up for time-based windows.

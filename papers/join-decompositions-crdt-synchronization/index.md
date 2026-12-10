@@ -52,6 +52,7 @@ The ideas are developed and evaluated in the later paper [Efficient Synchronizat
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [ConflictSync: Bandwidth Efficient Synchronization of Divergent State]({{ '/papers/conflictsync/' | relative_url }}). PaPoC 2026, set reconciliation over join decompositions with Bloom filters and rateless IBLTs.
 - [Efficient Synchronization of State-based CRDTs]({{ '/papers/efficient-synchronization-state-based-crdts/' | relative_url }}). ICDE 2019, the full development of this work.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). JPDC 2018.
 - [Practical Evaluation of the Lasp Programming Model at Large Scale]({{ '/papers/lasp-large-scale-evaluation/' | relative_url }}). PPDP 2017.

@@ -52,6 +52,7 @@ The argument is that adopters of eventual consistency already trade strong consi
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Bounding Byzantine Impact in Open CRDT Systems]({{ '/papers/bounding-byzantine-impact-open-crdt-systems/' | relative_url }}). PaPoC 2026, which adds impact-proportional proof of work to Byzantine-tolerant CRDTs.
 - [Making Operation-Based CRDTs Operation-Based]({{ '/papers/making-operation-based-crdts-operation-based/' | relative_url }}). DAIS 2014, the source of the causal-stability notion used here.
 - [Conflict-Free Replicated Data Types]({{ '/papers/conflict-free-replicated-data-types/' | relative_url }}). SSS 2011.
 - [Exactly-Once Quantity Transfer]({{ '/papers/exactly-once-quantity-transfer/' | relative_url }}). SRDS Workshops 2015.

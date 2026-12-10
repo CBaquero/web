@@ -54,6 +54,7 @@ Version stamps are the precursor of [Interval Tree Clocks]({{ '/papers/interval-
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Improving on Version Stamps]({{ '/papers/improving-on-version-stamps/' | relative_url }}). OTM Workshops 2007, which identifies namespace pollution in version stamps and sketches Dynamic Map Clocks.
 - [Interval Tree Clocks: A Logical Clock for Dynamic Systems]({{ '/papers/interval-tree-clocks/' | relative_url }}). OPODIS 2008.
 - [Bounded Version Vectors]({{ '/papers/bounded-version-vectors/' | relative_url }}). DISC 2004.
 - [Dotted Version Vectors]({{ '/papers/dotted-version-vectors/' | relative_url }}). DAIS 2014.

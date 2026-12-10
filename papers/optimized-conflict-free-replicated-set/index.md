@@ -68,6 +68,6 @@ The state size drops to **O(|elements| · n + n)** for *n* replicas, and to O(|e
 
 - [Eventually Consistent Register Revisited]({{ '/papers/eventually-consistent-register-revisited/' | relative_url }}). PaPoC 2016, which applies the same compact causality metadata to registers.
 - [Conflict-Free Replicated Data Types]({{ '/papers/conflict-free-replicated-data-types/' | relative_url }}). SSS 2011.
-- [Brief Announcement: Semantics of Eventually Consistent Replicated Sets](https://doi.org/10.1007/978-3-642-33651-5_48). DISC 2012.
+- [Brief Announcement: Semantics of Eventually Consistent Replicated Sets]({{ '/papers/semantics-eventually-consistent-replicated-sets/' | relative_url }}). DISC 2012, the peer-reviewed short version.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). JPDC 2018, which generalizes the tombstone-free design with dot stores and causal contexts.
 - [Dotted Version Vectors]({{ '/papers/dotted-version-vectors/' | relative_url }}). DAIS 2014.

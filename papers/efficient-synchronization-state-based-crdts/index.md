@@ -66,6 +66,7 @@ BP is enough in acyclic topologies. In topologies with cycles, which are the nor
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [ConflictSync: Bandwidth Efficient Synchronization of Divergent State]({{ '/papers/conflictsync/' | relative_url }}). PaPoC 2026, set reconciliation over join decompositions with Bloom filters and rateless IBLTs.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). JPDC 2018, the δ-CRDT framework this paper builds on.
 - [Join Decompositions for Efficient Synchronization of CRDTs after a Network Partition]({{ '/papers/join-decompositions-crdt-synchronization/' | relative_url }}). PMLDC 2016, the work-in-progress report that introduced join decompositions.
 - [Conflict-Free Replicated Data Types]({{ '/papers/conflict-free-replicated-data-types/' | relative_url }}). SSS 2011.

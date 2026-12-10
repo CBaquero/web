@@ -60,6 +60,7 @@ The paper:
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Probabilistic Causal Contexts for Scalable CRDTs]({{ '/papers/probabilistic-causal-contexts/' | relative_url }}). PaPoC 2023, which uses Age-Partitioned Bloom Filters as CRDT causal contexts.
 - [Conflict-Free Replicated Data Types]({{ '/papers/conflict-free-replicated-data-types/' | relative_url }}). SSS 2011, the paper that defined CRDTs.
 - [Efficient State-based CRDTs by Delta-Mutation]({{ '/papers/efficient-state-based-crdts-delta-mutation/' | relative_url }}). NETYS 2015, the earlier conference version of this work.
 - [Efficient State-based CRDTs by Decomposition]({{ '/papers/efficient-state-based-crdts-decomposition/' | relative_url }}). PaPEC 2014, the first work-in-progress report on δ-CRDTs.
