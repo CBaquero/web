@@ -65,6 +65,7 @@ For the original description of DVV (2010), you can also cite the technical repo
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Bounded Version Vectors]({{ '/papers/bounded-version-vectors/' | relative_url }}). DISC 2004.
 - [Interval Tree Clocks: A Logical Clock for Dynamic Systems]({{ '/papers/interval-tree-clocks/' | relative_url }}). OPODIS 2008.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). Uses dots and causal contexts to build optimized CRDTs.
 - [Concise Server-Wide Causality Management for Eventually Consistent Data Stores]({{ '/papers/concise-server-wide-causality-management/' | relative_url }}). DAIS 2015, server-wide clocks that build on DVV.

@@ -60,6 +60,9 @@ The supplemental material evaluates encoding quality, termination and asynchrono
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Fast Distributed Estimation of Empirical Mass Functions over Anonymous Networks]({{ '/papers/fast-distributed-estimation-empirical-mass-functions/' | relative_url }}). IEEE CDC 2013, which compares average-consensus and max-consensus estimators of distributions.
+- [Fast Estimation of Aggregates in Unstructured Networks]({{ '/papers/fast-estimation-aggregates-unstructured-networks/' | relative_url }}). ICAS 2009, the original conference paper introducing Extrema Propagation.
+- [Probabilistic Estimation of Network Size and Diameter]({{ '/papers/probabilistic-estimation-network-size-diameter/' | relative_url }}). LADC 2009, which runs Extrema Propagation with asynchronous rounds and extends it to diameter estimation.
 - [A Survey of Distributed Data Aggregation Algorithms]({{ '/papers/survey-distributed-data-aggregation/' | relative_url }}). IEEE Communications Surveys and Tutorials, 2015.
 - [Flow Updating: Fault-Tolerant Aggregation for Dynamic Networks]({{ '/papers/flow-updating/' | relative_url }}). JPDC, 2015.
 - [Spectra: Robust Estimation of Distribution Functions in Networks](https://arxiv.org/abs/1204.1373).

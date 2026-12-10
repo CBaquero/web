@@ -16,7 +16,7 @@ pdf: /pdf/jesus2015-flow-updating-jpdc-accepted.pdf
 pdf_version: "Author's accepted manuscript (accepted 16 February 2015), made available under the CC BY-NC-ND 4.0 license."
 other_versions:
   - label: "Earlier conference version: Fault-Tolerant Aggregation for Dynamic Networks, SRDS 2010"
-    url: "https://doi.org/10.1109/SRDS.2010.13"
+    url: "/web/papers/fault-tolerant-aggregation-dynamic-networks/"
 keywords: ["flow updating", "distributed aggregation", "averaging", "gossip-based aggregation", "fault tolerance", "message loss", "churn", "dynamic networks", "mass conservation", "push-sum", "idempotent messages", "failure detectors", "asynchronous networks", "network size estimation"]
 abstract: |
   Data aggregation is a fundamental building block of modern distributed systems. Averaging based approaches, commonly designated gossip-based, are an important class of aggregation algorithms as they allow all nodes to produce a result, converge to any required accuracy, and work independently from the network topology. However, existing approaches exhibit many dependability issues when used in faulty and dynamic environments. This paper describes and evaluates a fault tolerant distributed aggregation technique, Flow Updating, which overcomes the problems in previous averaging approaches and is able to operate on faulty dynamic networks. Experimental results show that this novel approach outperforms previous averaging algorithms; it self-adapts to churn and input value changes without requiring any periodic restart, supporting node crashes and high levels of message loss, and works in asynchronous networks. Realistic concerns have been taken into account in evaluating Flow Updating, like the use of unreliable failure detectors and asynchrony, targeting its application to realistic environments.
@@ -50,6 +50,9 @@ The evaluation compares Flow Updating with earlier averaging algorithms in synch
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Spectra: Robust Estimation of Distribution Functions in Networks]({{ '/papers/spectra-distribution-estimation/' | relative_url }}). DAIS 2012, which estimates distribution functions with a vector version of Flow Updating.
+- [Fault-Tolerant Aggregation for Dynamic Networks]({{ '/papers/fault-tolerant-aggregation-dynamic-networks/' | relative_url }}). SRDS 2010, the earlier conference version.
+- [Fault-Tolerant Aggregation by Flow Updating]({{ '/papers/fault-tolerant-aggregation-flow-updating/' | relative_url }}). DAIS 2009, the original Flow Updating paper.
 - [A Survey of Distributed Data Aggregation Algorithms]({{ '/papers/survey-distributed-data-aggregation/' | relative_url }}). IEEE COMST 2015.
 - [Extrema Propagation: Fast Distributed Estimation of Sums and Network Sizes]({{ '/papers/extrema-propagation/' | relative_url }}). IEEE TPDS 2012.
 - [Fault-Tolerant Aggregation: Flow-Updating Meets Mass-Distribution]({{ '/papers/flow-updating-meets-mass-distribution/' | relative_url }}). Distributed Computing 2017 (preliminary version at OPODIS 2011).

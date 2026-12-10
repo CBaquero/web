@@ -59,5 +59,6 @@ Wi-Fi hotspots and Bluetooth scanners spread across a city could reveal how peop
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Privacy Preserving Gate Counting with Collaborative Bluetooth Scanners]({{ '/papers/privacy-preserving-gate-counting/' | relative_url }}). OTM Workshops 2011, the earlier work on privacy-preserving counting of unique devices.
 - [Scalable Bloom Filters]({{ '/papers/scalable-bloom-filters/' | relative_url }}). Information Processing Letters, 2007.
 - [Why Logical Clocks are Easy]({{ '/papers/why-logical-clocks-are-easy/' | relative_url }}). Communications of the ACM, 2016.

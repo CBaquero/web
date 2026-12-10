@@ -64,6 +64,8 @@ Normal-form rules keep both trees small, so **stamps grow and shrink with the nu
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Version Stamps — Decentralized Version Vectors]({{ '/papers/version-stamps/' | relative_url }}). ICDCS 2002, the predecessor with fork/join identities.
+- [Bounded Version Vectors]({{ '/papers/bounded-version-vectors/' | relative_url }}). DISC 2004.
 - [Version Stamps: Decentralized Version Vectors](https://doi.org/10.1109/ICDCS.2002.1022304). ICDCS 2002, the authors' earlier mechanism, whose id management inspired ITC.
 - [Dotted Version Vectors: Logical Clocks for Optimistic Replication](https://arxiv.org/abs/1011.5808).
 - [Why Logical Clocks are Easy]({{ '/papers/why-logical-clocks-are-easy/' | relative_url }}). Communications of the ACM, 2016.
