@@ -54,4 +54,5 @@ The ideas are developed and evaluated in the later paper [Efficient Synchronizat
 
 - [Efficient Synchronization of State-based CRDTs]({{ '/papers/efficient-synchronization-state-based-crdts/' | relative_url }}). ICDE 2019, the full development of this work.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). JPDC 2018.
+- [Practical Evaluation of the Lasp Programming Model at Large Scale]({{ '/papers/lasp-large-scale-evaluation/' | relative_url }}). PPDP 2017.
 - [Composition in State-based Replicated Data Types]({{ '/papers/composition-state-based-replicated-data-types/' | relative_url }}). Bulletin of the EATCS 2017.

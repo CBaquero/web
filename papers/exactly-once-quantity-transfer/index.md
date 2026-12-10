@@ -60,4 +60,5 @@ The idea comes from [Handoff Counters]({{ '/papers/scalable-eventually-consisten
 ## Related papers (Carlos Baquero and co-authors)
 
 - [Scalable Eventually Consistent Counters over Unreliable Networks]({{ '/papers/scalable-eventually-consistent-counters/' | relative_url }}). Distributed Computing 2019, the Handoff Counters that inspired this protocol.
+- [Life Beyond Distributed Transactions on the Edge]({{ '/papers/life-beyond-distributed-transactions-edge/' | relative_url }}). MECC 2016, which points to this protocol for exactly-once delivery at the edge.
 - [Flow Updating: Fault-Tolerant Aggregation for Dynamic Networks]({{ '/papers/flow-updating/' | relative_url }}). JPDC 2015, another approach to averaging over unreliable networks.

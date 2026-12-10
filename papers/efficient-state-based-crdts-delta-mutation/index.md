@@ -62,6 +62,7 @@ The [journal version]({{ '/papers/delta-state-crdts/' | relative_url }}), "Delta
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Efficient State-based CRDTs by Decomposition]({{ '/papers/efficient-state-based-crdts-decomposition/' | relative_url }}). PaPEC 2014, the earlier work-in-progress report.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). JPDC 2018, the extended journal version.
 - [Efficient Synchronization of State-based CRDTs]({{ '/papers/efficient-synchronization-state-based-crdts/' | relative_url }}). ICDE 2019.
 - [Conflict-Free Replicated Data Types]({{ '/papers/conflict-free-replicated-data-types/' | relative_url }}). SSS 2011.

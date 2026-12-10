@@ -60,6 +60,7 @@ The [extended version](https://arxiv.org/abs/1710.04469), "Pure Operation-Based 
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Making Operation-based CRDTs Operation-based]({{ '/papers/making-operation-based-crdts-operation-based-papec/' | relative_url }}). PaPEC 2014, a two-page work-in-progress report on this work.
 - [Conflict-Free Replicated Data Types]({{ '/papers/conflict-free-replicated-data-types/' | relative_url }}). SSS 2011.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). JPDC 2018, the state-based counterpart for small messages.
 - [An Optimized Conflict-free Replicated Set]({{ '/papers/optimized-conflict-free-replicated-set/' | relative_url }}). INRIA RR-8083, 2012.

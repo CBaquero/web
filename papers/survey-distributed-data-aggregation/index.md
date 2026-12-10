@@ -62,7 +62,7 @@ Distributed systems often need **global properties computed by the nodes themsel
 ## Related papers (Carlos Baquero and co-authors)
 
 - [Extrema Propagation: Fast Distributed Estimation of Sums and Network Sizes]({{ '/papers/extrema-propagation/' | relative_url }}). IEEE TPDS 2012.
-- [Flow Updating: Fault-tolerant aggregation for dynamic networks](https://doi.org/10.1016/j.jpdc.2015.02.003). JPDC 2015.
+- [Flow Updating: Fault-Tolerant Aggregation for Dynamic Networks]({{ '/papers/flow-updating/' | relative_url }}). JPDC 2015.
 - [Dependability in Aggregation by Averaging](https://arxiv.org/abs/1011.6596).
-- [Fault-Tolerant Aggregation: Flow-Updating Meets Mass-Distribution](https://arxiv.org/abs/1109.4373). OPODIS 2011.
+- [Fault-Tolerant Aggregation: Flow-Updating Meets Mass-Distribution]({{ '/papers/flow-updating-meets-mass-distribution/' | relative_url }}). Distributed Computing 2017 (preliminary version at OPODIS 2011).
 - [Spectra: Robust Estimation of Distribution Functions in Networks](https://arxiv.org/abs/1204.1373).

@@ -52,5 +52,5 @@ The evaluation compares Flow Updating with earlier averaging algorithms in synch
 
 - [A Survey of Distributed Data Aggregation Algorithms]({{ '/papers/survey-distributed-data-aggregation/' | relative_url }}). IEEE COMST 2015.
 - [Extrema Propagation: Fast Distributed Estimation of Sums and Network Sizes]({{ '/papers/extrema-propagation/' | relative_url }}). IEEE TPDS 2012.
-- [Fault-Tolerant Aggregation: Flow-Updating Meets Mass-Distribution](https://arxiv.org/abs/1109.4373). OPODIS 2011.
+- [Fault-Tolerant Aggregation: Flow-Updating Meets Mass-Distribution]({{ '/papers/flow-updating-meets-mass-distribution/' | relative_url }}). Distributed Computing 2017 (preliminary version at OPODIS 2011).
 - [Dependability in Aggregation by Averaging](https://arxiv.org/abs/1011.6596).

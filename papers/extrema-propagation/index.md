@@ -60,7 +60,7 @@ The supplemental material evaluates encoding quality, termination and asynchrono
 
 ## Related papers (Carlos Baquero and co-authors)
 
-- [A Survey of Distributed Data Aggregation Algorithms](https://doi.org/10.1109/COMST.2014.2354398). IEEE Communications Surveys and Tutorials, 2015.
-- [Flow Updating: Fault-tolerant aggregation for dynamic networks](https://doi.org/10.1016/j.jpdc.2015.02.003). JPDC, 2015.
+- [A Survey of Distributed Data Aggregation Algorithms]({{ '/papers/survey-distributed-data-aggregation/' | relative_url }}). IEEE Communications Surveys and Tutorials, 2015.
+- [Flow Updating: Fault-Tolerant Aggregation for Dynamic Networks]({{ '/papers/flow-updating/' | relative_url }}). JPDC, 2015.
 - [Spectra: Robust Estimation of Distribution Functions in Networks](https://arxiv.org/abs/1204.1373).
 - [Fast Distributed Computation of Distances in Networks](https://arxiv.org/abs/1111.6087). IEEE CDC 2012.

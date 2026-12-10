@@ -66,7 +66,7 @@ Normal-form rules keep both trees small, so **stamps grow and shrink with the nu
 
 - [Version Stamps: Decentralized Version Vectors](https://doi.org/10.1109/ICDCS.2002.1022304). ICDCS 2002, the authors' earlier mechanism, whose id management inspired ITC.
 - [Dotted Version Vectors: Logical Clocks for Optimistic Replication](https://arxiv.org/abs/1011.5808).
-- [Why Logical Clocks are Easy](https://doi.org/10.1145/2890782). Communications of the ACM, 2016.
+- [Why Logical Clocks are Easy]({{ '/papers/why-logical-clocks-are-easy/' | relative_url }}). Communications of the ACM, 2016.
 - [Causality is Graphically Simple](https://arxiv.org/abs/2012.09086).
 
 For a history of the ideas behind logical clocks, see the report [The Clock That Ran Away: What Became of Time, Clocks, and the Ordering of Events]({{ '/genealogies/01-time-clocks/' | relative_url }}).
