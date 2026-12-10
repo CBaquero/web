@@ -49,6 +49,7 @@ The paper is an early example of the author's approach of explaining causality-t
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Using Structural Characteristics for Autonomous Operation]({{ '/papers/structural-characteristics-autonomous-operation/' | relative_url }}). ACM OSR 1999, with convergent merge components for autonomous mobile replicas, a CRDT precursor.
 - [Version Stamps — Decentralized Version Vectors]({{ '/papers/version-stamps/' | relative_url }}). ICDCS 2002.
 - [Why Logical Clocks are Easy]({{ '/papers/why-logical-clocks-are-easy/' | relative_url }}). Communications of the ACM, 2016.
 - [Causality is Graphically Simple]({{ '/papers/causality-is-graphically-simple/' | relative_url }}). arXiv 2020.

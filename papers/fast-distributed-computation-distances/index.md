@@ -43,7 +43,7 @@ This paper gives a faster, non-modular algorithm for **synchronous networks**.
   - its eccentricity by round D + ecc(i) + 2;
   - the **diameter** by round 2D + ecc(i) + 2, at most **3D + 1**;
   - the **radius** by round D + ecc(i) + 2R, at most **2D + 2R**.
-- **Same costs as the classic approach.** Message complexity is Θ(|V| |E| log |V|) bits, with the same space and computation. The algorithm also slightly improves the bounds for finding center nodes, without needing a special initiator.
+- **Same costs as the classic approach.** Message complexity is Θ(\|V\| \|E\| log \|V\|) bits, with the same space and computation. The algorithm also slightly improves the bounds for finding center nodes, without needing a special initiator.
 
 ## Cite this paper for
 

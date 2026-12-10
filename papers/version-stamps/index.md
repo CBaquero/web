@@ -36,7 +36,7 @@ This paper introduces **version stamps**, which give the version-tracking functi
 
 - **Frontier ordering.** The paper distinguishes comparing elements that **coexist** (a "frontier", which is what version vectors are for) from ordering any two events of a run (what vector clocks do). This clarifies the role of version vectors.
 - **Causal histories for dynamic settings.** A model in which replicas evolve by **update**, **fork**, which creates a new replica, and **join**, which merges two.
-- **The stamp.** Each version stamp is a pair [update | id], with each component a set of binary strings.
+- **The stamp.** Each version stamp is a pair [update \| id], with each component a set of binary strings.
   - **Fork** appends 0 or 1 to the parent's id, so new identities are created locally and are guaranteed unique among coexisting replicas.
   - **Join** merges the ids and the update components.
   - **Update** records the current id in the update component.

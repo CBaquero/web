@@ -15,7 +15,7 @@ In <em>{{ page.venue }}</em>{% if page.series %}, {{ page.series }}{% endif %}, 
 {% for l in page.other_versions %}<br><a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
 
 <h2>{{ page.abstract_heading | default: "Abstract" }}</h2>
-{{ page.abstract | markdownify }}
+{% if page.abstract_heading %}{{ page.abstract | markdownify }}{% else %}{{ page.abstract | replace: "\", "\\" | replace: "*", "\*" | replace: "_", "\_" | replace: "|", "\|" | markdownify }}{% endif %}
 
 {{ content }}
 

@@ -49,7 +49,7 @@ Replicated **sets** are among the most widely used eventually consistent data ty
 - When merging, an element present in one replica but absent from the other is kept only if the other replica's version vector has **not** yet seen its identifier. If it has, the element was removed there. The vector therefore replaces tombstones.
 - **Repeated adds are coalesced**: for each element and source replica only the latest add's identifier is kept.
 
-The state size drops to **O(|elements| · n + n)** for *n* replicas, and to O(|elements| + n) in the common case. The technique carries over to other CRDTs where elements are added and removed, such as maps, graphs and sequences. Riak's implementation of this design is called **ORSWOT** (Observe Remove Set WithOut Tombstones).
+The state size drops to **O(\|elements\| · n + n)** for *n* replicas, and to O(\|elements\| + n) in the common case. The technique carries over to other CRDTs where elements are added and removed, such as maps, graphs and sequences. Riak's implementation of this design is called **ORSWOT** (Observe Remove Set WithOut Tombstones).
 
 ## Cite this paper for
 

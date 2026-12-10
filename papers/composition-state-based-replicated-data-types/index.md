@@ -49,6 +49,7 @@ Most of the lattice constructions are standard order theory. The contribution is
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Using Structural Characteristics for Autonomous Operation]({{ '/papers/structural-characteristics-autonomous-operation/' | relative_url }}). ACM OSR 1999, with convergent merge components for autonomous mobile replicas, a CRDT precursor.
 - [Conflict-Free Replicated Data Types]({{ '/papers/conflict-free-replicated-data-types/' | relative_url }}). SSS 2011.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). JPDC 2018.
 - [The Single-Writer Principle in CRDT Composition]({{ '/papers/single-writer-principle-crdt-composition/' | relative_url }}). PMLDC 2017, a composition built on lexicographic products.
