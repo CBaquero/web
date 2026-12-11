@@ -51,6 +51,7 @@ These directions were developed in [Flow Updating: Fault-Tolerant Aggregation fo
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Dependability in Aggregation by Averaging]({{ '/papers/dependability-aggregation-averaging/' | relative_url }}). INForum 2009 (arXiv 2010), on how message loss, crashes and interleaving break mass conservation in averaging-based aggregation.
 - [Flow Updating: Fault-Tolerant Aggregation for Dynamic Networks]({{ '/papers/flow-updating/' | relative_url }}). JPDC 2015, the extended journal version.
 - [Fault-Tolerant Aggregation: Flow-Updating Meets Mass-Distribution]({{ '/papers/flow-updating-meets-mass-distribution/' | relative_url }}). Distributed Computing 2017.
 - [A Survey of Distributed Data Aggregation Algorithms]({{ '/papers/survey-distributed-data-aggregation/' | relative_url }}). IEEE COMST 2015.

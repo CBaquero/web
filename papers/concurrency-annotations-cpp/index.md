@@ -49,5 +49,6 @@ Concurrent object-oriented languages suffer from the **inheritance anomaly**: sy
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Integration of Concurrency Control in a Language with Subtyping and Subclassing]({{ '/papers/concurrency-control-subtyping-subclassing-balloon/' | relative_url }}). USENIX COOTS 1995, with Rui Oliveira and Francisco Moura, which carries the annotations model into Balloon, a language separating types from classes, to solve the inheritance anomaly.
 - [Using Structural Characteristics for Autonomous Operation]({{ '/papers/structural-characteristics-autonomous-operation/' | relative_url }}). ACM OSR 1999, a later paper by the same authors.
 - [Improving Causality Logging in Mobile Computing Networks]({{ '/papers/improving-causality-logging-mobile-networks/' | relative_url }}). ACM MC2R 1998.

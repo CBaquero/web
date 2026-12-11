@@ -67,4 +67,7 @@ Over long time scales Bitcoin's price follows a **power law in time**, but that 
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Bitcoin Price Prediction: Peer-Reviewed Evidence and Social Media Discourse]({{ '/papers/bitcoin-price-prediction-evidence-discourse/' | relative_url }}). arXiv 2026, a survey finding that no peer-reviewed model robustly beats the naive forecast at 1–6 months, with proposed evaluation standards.
+- [Deceleration without Identification: Testing a Power-Law Trend in Bitcoin Prices under Persistent Noise]({{ '/papers/deceleration-without-identification-bitcoin/' | relative_url }}). arXiv 2026, with Raquel Menezes, a pre-registered low-frequency test showing deceleration in Bitcoin's trend without identifying whether it is a power law.
+- [Bitcoin's Power Law: Weak Structure, Strong Forecasts]({{ '/papers/bitcoin-power-law-weak-structure-strong-forecasts/' | relative_url }}). arXiv 2026, with Raquel Menezes, which tests the power-law claim with the Clauset–Shalizi–Newman protocol and finds it weak as structure but strong as a 12–24 month forecaster.
 - [Distributed Generalized Linear Models: A Privacy-Preserving Approach]({{ '/papers/distributed-generalized-linear-models/' | relative_url }}). Computational Statistics 2025, another statistical-modelling paper with Daniel Tinoco.

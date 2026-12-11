@@ -64,5 +64,6 @@ Fitting a regression model usually means pooling all the data in one place. That
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Visual Spatial Learning: Single-Field Spatial Interpolation Using Convolutional Neural Networks]({{ '/papers/visual-spatial-learning-cnn-interpolation/' | relative_url }}). arXiv 2026, with Daniel Tinoco, Raquel Menezes and Alexandra Silva, on CNN interpolation of a single sparse spatial field as an alternative to Kriging.
 - [The Naive–Power Law Blend as a Robust Baseline for Bitcoin Price Forecasting]({{ '/papers/naive-power-law-blend-bitcoin-forecasting/' | relative_url }}). Digital Finance 2026, another statistical-modelling paper with Daniel Tinoco.
 - [Fast Distributed Estimation of Empirical Mass Functions over Anonymous Networks]({{ '/papers/fast-distributed-estimation-empirical-mass-functions/' | relative_url }}). IEEE CDC 2013, another distributed statistical estimation, here in anonymous networks.

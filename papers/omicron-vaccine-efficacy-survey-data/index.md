@@ -6,7 +6,6 @@ authors: ["Jesús Rufino", "Carlos Baquero", "Davide Frey", "Christin A. Glorios
 venue: "Scientific Reports"
 venue_type: journal
 volume: 13
-firstpage: 900
 year: 2023
 pub_date: "2023/01/17"
 publisher: "Nature Portfolio (Springer Nature)"

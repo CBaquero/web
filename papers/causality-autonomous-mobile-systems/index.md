@@ -49,6 +49,7 @@ bibtex: |
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Indirect Calls: Remote Invocations on Loosely Coupled Systems]({{ '/papers/indirect-calls-loosely-coupled-systems/' | relative_url }}). Technical report 1996, earlier work by the author on one-way invocations carried between intermittently connected machines.
 - [Panasync: Dependency Tracking among File Copies]({{ '/papers/panasync-dependency-tracking-file-copies/' | relative_url }}). ACM SIGOPS EW 2000, which applies autonomous causality to tracking file copies.
 - [Version Stamps — Decentralized Version Vectors]({{ '/papers/version-stamps/' | relative_url }}). ICDCS 2002, which develops decentralized fork and join identities into a full mechanism.
 - [Interval Tree Clocks: A Logical Clock for Dynamic Systems]({{ '/papers/interval-tree-clocks/' | relative_url }}). OPODIS 2008, the later fork-event-join model with compact identities.

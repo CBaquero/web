@@ -58,6 +58,8 @@ Early in the pandemic, officially confirmed cases undercounted infections becaus
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [CoronaSurveys: Using Surveys with Indirect Reporting to Estimate the Incidence and Evolution of Epidemics]({{ '/papers/coronasurveys-indirect-reporting-epidemics/' | relative_url }}). KDD 2020 Humanitarian Mapping workshop (arXiv), on the network scale-up method for epidemic monitoring in low- and middle-income countries.
+- [Measuring Icebergs: Using Different Methods to Estimate the Number of COVID-19 Cases in Portugal and Spain]({{ '/papers/measuring-icebergs-covid-portugal-spain/' | relative_url }}). medRxiv 2020, the first CoronaSurveys report, comparing survey-based and fatality-based case estimates.
 - [Estimating the COVID-19 Prevalence in Spain With Indirect Reporting via Open Surveys]({{ '/papers/covid-prevalence-spain-indirect-reporting/' | relative_url }}). Frontiers in Public Health 2021, which validates CoronaSurveys' indirect reporting against Spain's serology study (R² = 0.89).
 - [Using Survey Data to Estimate the Impact of the Omicron Variant on Vaccine Efficacy against COVID-19 Infection]({{ '/papers/omicron-vaccine-efficacy-survey-data/' | relative_url }}). Scientific Reports 2023, which uses a Random Forest symptom classifier on UMD-CTIS data to estimate the drop in vaccine efficacy under Omicron.
 - [Performance and Explainability of Feature Selection-Boosted Tree-Based Classifiers for COVID-19 Detection]({{ '/papers/feature-selection-tree-classifiers-covid-detection/' | relative_url }}). Heliyon 2024, the follow-up: tree-based classifiers with Shapley-guided feature selection on UMD-CTIS data.
