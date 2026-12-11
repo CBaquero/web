@@ -54,6 +54,7 @@ This line of work led to [Interval Tree Clocks]({{ '/papers/interval-tree-clocks
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Panasync: Dependency Tracking among File Copies]({{ '/papers/panasync-dependency-tracking-file-copies/' | relative_url }}). ACM SIGOPS EW 2000, the file-replication system that motivated version stamps.
 - [Version Stamps — Decentralized Version Vectors]({{ '/papers/version-stamps/' | relative_url }}). ICDCS 2002.
 - [Interval Tree Clocks: A Logical Clock for Dynamic Systems]({{ '/papers/interval-tree-clocks/' | relative_url }}). OPODIS 2008.
 - [Bounded Version Vectors]({{ '/papers/bounded-version-vectors/' | relative_url }}). DISC 2004.

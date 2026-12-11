@@ -53,5 +53,6 @@ A **term-partitioned inverted index** over a DHT maps each keyword to its **occu
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [What Ever Happened to Peer-to-Peer Systems?]({{ '/papers/what-ever-happened-peer-to-peer/' | relative_url }}). Communications of the ACM 2023, a retrospective column on the legacy of P2P systems.
 - [Implementing Range Queries with a Decentralized Balanced Tree over Distributed Hash Tables]({{ '/papers/range-queries-decentralized-balanced-tree-dht/' | relative_url }}). NBiS 2007, which uses the same DEB tree for range queries over DHTs.
 - [Towards Peer-to-Peer Content Indexing]({{ '/papers/towards-p2p-content-indexing/' | relative_url }}). ACM OSR 2003, an earlier look at keyword hot spots in DHT indexing.

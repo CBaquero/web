@@ -57,5 +57,6 @@ DHTs hash keys to locate objects, which destroys key locality, so they cannot an
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [What Ever Happened to Peer-to-Peer Systems?]({{ '/papers/what-ever-happened-peer-to-peer/' | relative_url }}). Communications of the ACM 2023, a retrospective column on the legacy of P2P systems.
 - [Search Optimizations in Structured Peer-to-Peer Systems]({{ '/papers/search-optimizations-structured-p2p/' | relative_url }}). WETICE 2009, also with Nuno Lopes, which uses DEB trees to balance DHT-based inverted indexes and optimize multi-keyword search.
 - [Towards Peer-to-Peer Content Indexing]({{ '/papers/towards-p2p-content-indexing/' | relative_url }}). ACM OSR 2003, also with Nuno Lopes, on load balancing keyword indexes over DHTs.

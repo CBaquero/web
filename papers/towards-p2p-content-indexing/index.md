@@ -51,6 +51,7 @@ DHTs such as Chord, Pastry, CAN, Tapestry and Kademlia spread **keys** evenly ov
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [What Ever Happened to Peer-to-Peer Systems?]({{ '/papers/what-ever-happened-peer-to-peer/' | relative_url }}). Communications of the ACM 2023, a retrospective column on the legacy of P2P systems.
 - [Search Optimizations in Structured Peer-to-Peer Systems]({{ '/papers/search-optimizations-structured-p2p/' | relative_url }}). WETICE 2009, also with Nuno Lopes, which uses DEB trees to balance DHT-based inverted indexes and optimize multi-keyword search.
 - [Implementing Range Queries with a Decentralized Balanced Tree over Distributed Hash Tables]({{ '/papers/range-queries-decentralized-balanced-tree-dht/' | relative_url }}). NBiS 2007, also with Nuno Lopes, on range queries over generic DHTs.
 - [Scalable Bloom Filters]({{ '/papers/scalable-bloom-filters/' | relative_url }}). Information Processing Letters, 2007.

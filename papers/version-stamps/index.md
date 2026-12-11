@@ -42,7 +42,7 @@ This paper introduces **version stamps**, which give the version-tracking functi
   - **Update** records the current id in the update component.
   - Stamps can be **simplified after joins**, because fewer coexisting elements need shorter identities.
 - **Correctness.** The paper proves that comparing version stamps gives the same relation between coexisting elements as comparing their causal histories.
-- The paper reports a C++ implementation of version stamps for file replication in the PANASYNC project.
+- The paper reports a C++ implementation of version stamps for file replication in the PANASYNC project (see [Panasync]({{ '/papers/panasync-dependency-tracking-file-copies/' | relative_url }})).
 
 Version stamps are the precursor of [Interval Tree Clocks]({{ '/papers/interval-tree-clocks/' | relative_url }}) (OPODIS 2008), which extend the fork–event–join idea into a general logical clock.
 
@@ -54,6 +54,7 @@ Version stamps are the precursor of [Interval Tree Clocks]({{ '/papers/interval-
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Panasync: Dependency Tracking among File Copies]({{ '/papers/panasync-dependency-tracking-file-copies/' | relative_url }}). ACM SIGOPS EW 2000, the file-replication system that motivated version stamps.
 - [Causality in Autonomous Mobile Systems]({{ '/papers/causality-autonomous-mobile-systems/' | relative_url }}). ERSADS 1999, an early time-stamping scheme for causality with fork (duplication) and join (combination) and no global identities.
 - [Improving on Version Stamps]({{ '/papers/improving-on-version-stamps/' | relative_url }}). OTM Workshops 2007, which identifies namespace pollution in version stamps and sketches Dynamic Map Clocks.
 - [Interval Tree Clocks: A Logical Clock for Dynamic Systems]({{ '/papers/interval-tree-clocks/' | relative_url }}). OPODIS 2008.

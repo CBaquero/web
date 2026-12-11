@@ -51,4 +51,7 @@ Most community detection groups the **nodes** of a network. Grouping the **links
 
 ## Related papers (Carlos Baquero and co-authors)
 
-No other paper on this site is closely related yet. This paper comes from a collaboration with Dongxiao He, Di Jin and Dayou Liu on community detection in complex networks. The other papers on this site are mostly on distributed systems.
+- [A Markov Random Walk under Constraint for Discovering Overlapping Communities in Complex Networks]({{ '/papers/markov-random-walk-overlapping-communities/' | relative_url }}). JSTAT 2011, overlapping communities found by a random walk constrained by the annealed network (UEOC).
+- [Extending a Configuration Model to Find Communities in Complex Networks]({{ '/papers/extending-configuration-model-communities/' | relative_url }}). JSTAT 2013, a degree-preserving generative model for disjoint and overlapping node communities, also fitted by NMF.
+- [Genetic Algorithm with Local Search for Community Mining in Complex Networks]({{ '/papers/genetic-algorithm-local-search-community-mining-ictai/' | relative_url }}). ICTAI 2010, the group's earlier genetic algorithm for community detection (GALS).
+- [Genetic Algorithm with a Local Search Strategy for Discovering Communities in Complex Networks]({{ '/papers/genetic-algorithm-local-search-communities-ijcis/' | relative_url }}). IJCIS 2013, earlier community-detection work by the same group: a genetic algorithm for node communities based on modularity.
