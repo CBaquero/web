@@ -60,6 +60,7 @@ Scalable Bloom filters are widely implemented. Examples:
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Towards Peer-to-Peer Content Indexing]({{ '/papers/towards-p2p-content-indexing/' | relative_url }}). ACM OSR 2003, which uses Bloom filters for probabilistic insertion filtering in DHT keyword indexing.
 - [Age-Partitioned Bloom Filters]({{ '/papers/age-partitioned-bloom-filters/' | relative_url }}). Bloom filters over sliding windows of a data stream.
 - [Time-limited Bloom Filter]({{ '/papers/time-limited-bloom-filter/' | relative_url }}). Membership with time-based expiry.
 - [Rateless Bloom Filters: Set Reconciliation for Divergent Replicas with Variable-Sized Elements](https://arxiv.org/abs/2510.27614).

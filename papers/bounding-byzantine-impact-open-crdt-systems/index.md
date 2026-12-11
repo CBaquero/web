@@ -58,6 +58,7 @@ This paper proposes **bounded Byzantine CRDTs**, a **resource-bounded adversary 
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [The CoronaSurveys System for COVID-19 Incidence Data Collection and Processing]({{ '/papers/coronasurveys-system/' | relative_url }}). Frontiers in Computer Science 2021, an earlier paper with Antonio Fernández Anta and Davide Frey, on COVID-19 monitoring with open surveys.
 - [As Secure as Possible Eventual Consistency: Work in Progress]({{ '/papers/as-secure-as-possible-eventual-consistency/' | relative_url }}). PaPoC 2017.
 - [CRDT-Based Game State Synchronization in Peer-to-Peer VR]({{ '/papers/crdt-game-state-synchronization-p2p-vr/' | relative_url }}). PaPoC 2025.
 - [Conflict-Free Replicated Data Types]({{ '/papers/conflict-free-replicated-data-types/' | relative_url }}). SSS 2011.

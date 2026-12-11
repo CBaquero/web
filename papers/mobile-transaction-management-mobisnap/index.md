@@ -59,6 +59,7 @@ The related-work section compares Mobisnap with Oracle Lite, Bayou, Gray et al.'
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Forby: Providing Groupware Features Relying on Distributed File System Event Dissemination]({{ '/papers/forby-groupware-file-system-events/' | relative_url }}). CRIWG 2009, a later collaboration with Nuno Preguiça.
 - [SwiftCloud: Fault-Tolerant Geo-Replication Integrated all the Way to the Client Machine]({{ '/papers/swiftcloud-geo-replication-client-machine/' | relative_url }}). SRDS Workshops 2014.
 - [Exactly-Once Quantity Transfer]({{ '/papers/exactly-once-quantity-transfer/' | relative_url }}). SRDS Workshops 2015.
 - [Using Structural Characteristics for Autonomous Operation]({{ '/papers/structural-characteristics-autonomous-operation/' | relative_url }}). ACM OSR 1999.

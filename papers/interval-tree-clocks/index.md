@@ -64,6 +64,7 @@ Normal-form rules keep both trees small, so **stamps grow and shrink with the nu
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Causality in Autonomous Mobile Systems]({{ '/papers/causality-autonomous-mobile-systems/' | relative_url }}). ERSADS 1999, an early time-stamping scheme for causality with fork (duplication) and join (combination) and no global identities.
 - [Improving on Version Stamps]({{ '/papers/improving-on-version-stamps/' | relative_url }}). OTM Workshops 2007, which identifies namespace pollution in version stamps and sketches Dynamic Map Clocks.
 - [Version Stamps — Decentralized Version Vectors]({{ '/papers/version-stamps/' | relative_url }}). ICDCS 2002, the predecessor with fork/join identities.
 - [Bounded Version Vectors]({{ '/papers/bounded-version-vectors/' | relative_url }}). DISC 2004.
