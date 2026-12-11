@@ -60,6 +60,7 @@ The [extended version](https://arxiv.org/abs/1710.04469), "Pure Operation-Based 
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Higher-Order Patterns in Replicated Data Types]({{ '/papers/higher-order-patterns-replicated-data-types/' | relative_url }}). PaPoC 2019, which derives flags, sets and registers from four primitive CRDTs with higher-order denotations (Causal, Lww, Set, Map).
 - [Making Operation-based CRDTs Operation-based]({{ '/papers/making-operation-based-crdts-operation-based-papec/' | relative_url }}). PaPEC 2014, a two-page work-in-progress report on this work.
 - [Conflict-Free Replicated Data Types]({{ '/papers/conflict-free-replicated-data-types/' | relative_url }}). SSS 2011.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). JPDC 2018, the state-based counterpart for small messages.

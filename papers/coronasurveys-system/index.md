@@ -58,4 +58,7 @@ Early in the pandemic, officially confirmed cases undercounted infections becaus
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Performance and Explainability of Feature Selection-Boosted Tree-Based Classifiers for COVID-19 Detection]({{ '/papers/feature-selection-tree-classifiers-covid-detection/' | relative_url }}). Heliyon 2024, the follow-up: tree-based classifiers with Shapley-guided feature selection on UMD-CTIS data.
+- [Consistent Comparison of Symptom-based Methods for COVID-19 Infection Detection]({{ '/papers/symptom-based-covid-detection-comparison/' | relative_url }}). International Journal of Medical Informatics 2023, which compares 15 symptom-based detection methods on UMD-CTIS data.
+- [Social Compliance With NPIs, Mobility Patterns, and Reproduction Number: Lessons From COVID-19 in Europe]({{ '/papers/social-compliance-npis-mobility-reproduction-number/' | relative_url }}). IEEE Access 2025, also with Antonio Fernández Anta, on how NPIs, mobility and Rt relate across 13 European countries, using aggregated CTIS data from the CoronaSurveys repository.
 - [Bounding Byzantine Impact in Open CRDT Systems]({{ '/papers/bounding-byzantine-impact-open-crdt-systems/' | relative_url }}). PaPoC 2026, a later paper with Antonio Fernández Anta and Davide Frey, on a different topic (CRDT security).

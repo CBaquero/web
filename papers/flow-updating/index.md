@@ -50,6 +50,7 @@ The evaluation compares Flow Updating with earlier averaging algorithms in synch
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Aggregation Protocols in Light of Reliable Communication]({{ '/papers/aggregation-protocols-reliable-communication/' | relative_url }}). NCA 2017, an empirical comparison of Push-Sum, Flow Updating and DRG under loss, duplication and partitions, with and without an exactly-once layer.
 - [Spectra: Robust Estimation of Distribution Functions in Networks]({{ '/papers/spectra-distribution-estimation/' | relative_url }}). DAIS 2012, which estimates distribution functions with a vector version of Flow Updating.
 - [Fault-Tolerant Aggregation for Dynamic Networks]({{ '/papers/fault-tolerant-aggregation-dynamic-networks/' | relative_url }}). SRDS 2010, the earlier conference version.
 - [Fault-Tolerant Aggregation by Flow Updating]({{ '/papers/fault-tolerant-aggregation-flow-updating/' | relative_url }}). DAIS 2009, the original Flow Updating paper.

@@ -48,6 +48,7 @@ The paper notes that the construction already appears hidden inside some CRDT co
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Higher-Order Patterns in Replicated Data Types]({{ '/papers/higher-order-patterns-replicated-data-types/' | relative_url }}). PaPoC 2019, which derives flags, sets and registers from four primitive CRDTs with higher-order denotations (Causal, Lww, Set, Map).
 - [Composition in State-based Replicated Data Types]({{ '/papers/composition-state-based-replicated-data-types/' | relative_url }}). Bulletin of the EATCS 2017, on lattice compositions including lexicographic products.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). JPDC 2018, whose counters use this pattern implicitly.
 - [Join Decompositions for Efficient Synchronization of CRDTs after a Network Partition]({{ '/papers/join-decompositions-crdt-synchronization/' | relative_url }}). PMLDC 2016.

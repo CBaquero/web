@@ -59,6 +59,7 @@ The idea comes from [Handoff Counters]({{ '/papers/scalable-eventually-consisten
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Aggregation Protocols in Light of Reliable Communication]({{ '/papers/aggregation-protocols-reliable-communication/' | relative_url }}). NCA 2017, an empirical comparison of Push-Sum, Flow Updating and DRG under loss, duplication and partitions, with and without an exactly-once layer.
 - [Scalable Eventually Consistent Counters over Unreliable Networks]({{ '/papers/scalable-eventually-consistent-counters/' | relative_url }}). Distributed Computing 2019, the Handoff Counters that inspired this protocol.
 - [Life Beyond Distributed Transactions on the Edge]({{ '/papers/life-beyond-distributed-transactions-edge/' | relative_url }}). MECC 2016, which points to this protocol for exactly-once delivery at the edge.
 - [Flow Updating: Fault-Tolerant Aggregation for Dynamic Networks]({{ '/papers/flow-updating/' | relative_url }}). JPDC 2015, another approach to averaging over unreliable networks.
