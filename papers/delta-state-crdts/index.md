@@ -60,6 +60,7 @@ The paper:
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Cache Merging as a Convergent Replicated State for Multi-Agent Latent Reasoning]({{ '/papers/cache-merging-convergent-latent-reasoning/' | relative_url }}). arXiv 2026, with Luís Brito, which applies state-based CRDTs to merging LLM agents' KV-cache state.
 - [Probabilistic Causal Contexts for Scalable CRDTs]({{ '/papers/probabilistic-causal-contexts/' | relative_url }}). PaPoC 2023, which uses Age-Partitioned Bloom Filters as CRDT causal contexts.
 - [Conflict-Free Replicated Data Types]({{ '/papers/conflict-free-replicated-data-types/' | relative_url }}). SSS 2011, the paper that defined CRDTs.
 - [Efficient State-based CRDTs by Delta-Mutation]({{ '/papers/efficient-state-based-crdts-delta-mutation/' | relative_url }}). NETYS 2015, the earlier conference version of this work.

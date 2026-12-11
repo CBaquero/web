@@ -55,5 +55,6 @@ Earlier symptom-based COVID-19 detectors use a few hand-picked symptoms. This pa
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Using Survey Data to Estimate the Impact of the Omicron Variant on Vaccine Efficacy against COVID-19 Infection]({{ '/papers/omicron-vaccine-efficacy-survey-data/' | relative_url }}). Scientific Reports 2023, which uses a Random Forest symptom classifier on UMD-CTIS data to estimate the drop in vaccine efficacy under Omicron.
 - [Consistent Comparison of Symptom-based Methods for COVID-19 Infection Detection]({{ '/papers/symptom-based-covid-detection-comparison/' | relative_url }}). International Journal of Medical Informatics 2023, a comparison of earlier methods on the same kind of UMD-CTIS data, by the same authors.
 - [The CoronaSurveys System for COVID-19 Incidence Data Collection and Processing]({{ '/papers/coronasurveys-system/' | relative_url }}). Frontiers in Computer Science 2021, the CoronaSurveys project whose repository hosts the aggregated data.

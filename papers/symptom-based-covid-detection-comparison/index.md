@@ -69,6 +69,7 @@ During the pandemic, many methods were proposed to flag likely COVID-19 cases fr
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Using Survey Data to Estimate the Impact of the Omicron Variant on Vaccine Efficacy against COVID-19 Infection]({{ '/papers/omicron-vaccine-efficacy-survey-data/' | relative_url }}). Scientific Reports 2023, which uses a Random Forest symptom classifier on UMD-CTIS data to estimate the drop in vaccine efficacy under Omicron.
 - [Performance and Explainability of Feature Selection-Boosted Tree-Based Classifiers for COVID-19 Detection]({{ '/papers/feature-selection-tree-classifiers-covid-detection/' | relative_url }}). Heliyon 2024, the follow-up: tree-based classifiers with Shapley-guided feature selection on UMD-CTIS data.
 - [The CoronaSurveys System for COVID-19 Incidence Data Collection and Processing]({{ '/papers/coronasurveys-system/' | relative_url }}). Frontiers in Computer Science 2021, which includes estimators based on the UMD symptom survey.
 - [Social Compliance With NPIs, Mobility Patterns, and Reproduction Number: Lessons From COVID-19 in Europe]({{ '/papers/social-compliance-npis-mobility-reproduction-number/' | relative_url }}). IEEE Access 2025, which also uses UMD-CTIS data.

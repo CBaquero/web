@@ -57,6 +57,9 @@ Written in mid-2022, before ChatGPT's public release, this column is itself an e
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Pondering the Ugly Underbelly, and Whether Images Are Real]({{ '/papers/ugly-underbelly-images-real/' | relative_url }}). Communications of the ACM 2024, with Robin K. Hill, including the post "All Photos Are Fake Until Proven Real" on AI images and content provenance.
+- [The Dynamics of Remembering and Forgetting]({{ '/papers/dynamics-remembering-forgetting/' | relative_url }}). Communications of the ACM 2022, with Rosa Cabecinhas, on biases in how credit is given to authors.
+- [When Science Goes Agentic]({{ '/papers/when-science-goes-agentic/' | relative_url }}). Communications of the ACM 2026, a later column on AI agents doing research and what that means for review and publishing.
 - [Picking Publication Targets]({{ '/papers/picking-publication-targets/' | relative_url }}). Communications of the ACM 2022, another column by the author, on choosing where to publish.
 - [What Ever Happened to Peer-to-Peer Systems?]({{ '/papers/what-ever-happened-peer-to-peer/' | relative_url }}). Communications of the ACM 2023, another column by the author.
 - [A Year Embedded in the Crypto-NFT Space]({{ '/papers/year-embedded-crypto-nft-space/' | relative_url }}). Communications of the ACM 2023, another column by the author.

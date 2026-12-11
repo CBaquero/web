@@ -60,5 +60,7 @@ First posted on BLOG@CACM in November 2021 as "Publishing, The Choice and The Lu
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [The Dynamics of Remembering and Forgetting]({{ '/papers/dynamics-remembering-forgetting/' | relative_url }}). Communications of the ACM 2022, with Rosa Cabecinhas, on biases in how credit is given to authors.
+- [When Science Goes Agentic]({{ '/papers/when-science-goes-agentic/' | relative_url }}). Communications of the ACM 2026, a later column on AI agents doing research and what that means for review and publishing.
 - [Is Having AI Generate Text Cheating?]({{ '/papers/is-having-ai-generate-text-cheating/' | relative_url }}). Communications of the ACM 2022, another column by the author, on writing and authorship.
 - [What Ever Happened to Peer-to-Peer Systems?]({{ '/papers/what-ever-happened-peer-to-peer/' | relative_url }}). Communications of the ACM 2023, another column by the author.
