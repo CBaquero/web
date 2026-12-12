@@ -59,6 +59,9 @@ People routinely use plain **file copying** for very different purposes: backups
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [ID Generation in Mobile Environments]({{ '/papers/id-generation-mobile-environments/' | relative_url }}). CSMU 2006 poster, which compares Panasync's distributed ID creation with UUIDs and centralized schemes for mobile systems.
+- [Towards Efficient Time-stamping for Autonomous Versioning]({{ '/papers/time-stamping-autonomous-versioning/' | relative_url }}). EPCM'99, with Paulo Sérgio Almeida, an early sketch of decentralized versioning in which forks and joins refine and sum boolean expressions that simplify on convergence.
+- [FEW: File Management for Portable Devices]({{ '/papers/few-file-management-portable-devices/' | relative_url }}). IWSSPS 2005, with Nuno Preguiça and others, a replicated file system design for portable storage that relies on autonomous version tracking such as version stamps.
 - [Version Stamps — Decentralized Version Vectors]({{ '/papers/version-stamps/' | relative_url }}). ICDCS 2002, the autonomous time-stamping mechanism developed for Panasync.
 - [Causality in Autonomous Mobile Systems]({{ '/papers/causality-autonomous-mobile-systems/' | relative_url }}). ERSADS 1999, the earlier work on autonomous causality that Panasync builds on.
 - [Improving on Version Stamps]({{ '/papers/improving-on-version-stamps/' | relative_url }}). RDDS 2007, a more compact successor to version stamps.

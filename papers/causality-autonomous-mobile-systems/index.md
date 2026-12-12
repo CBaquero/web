@@ -49,6 +49,8 @@ bibtex: |
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Towards Efficient Time-stamping for Autonomous Versioning]({{ '/papers/time-stamping-autonomous-versioning/' | relative_url }}). EPCM'99, with Paulo Sérgio Almeida, an early sketch of decentralized versioning in which forks and joins refine and sum boolean expressions that simplify on convergence.
+- [Specification of Convergent Abstract Data Types for Autonomous Mobile Computing]({{ '/papers/convergent-abstract-data-types-mobile-computing/' | relative_url }}). Technical report 1997, with Francisco Moura, an early formulation of convergent data types whose replicas form a join semi-lattice under autonomous fork and join.
 - [Indirect Calls: Remote Invocations on Loosely Coupled Systems]({{ '/papers/indirect-calls-loosely-coupled-systems/' | relative_url }}). Technical report 1996, earlier work by the author on one-way invocations carried between intermittently connected machines.
 - [Panasync: Dependency Tracking among File Copies]({{ '/papers/panasync-dependency-tracking-file-copies/' | relative_url }}). ACM SIGOPS EW 2000, which applies autonomous causality to tracking file copies.
 - [Version Stamps — Decentralized Version Vectors]({{ '/papers/version-stamps/' | relative_url }}). ICDCS 2002, which develops decentralized fork and join identities into a full mechanism.

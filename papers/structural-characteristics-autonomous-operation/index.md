@@ -58,6 +58,8 @@ These are join-based merges, with an explicit evolution order, idempotence, comm
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [MobiSnap: Managing Database Snapshots in a Mobile Environment]({{ '/papers/mobisnap-database-snapshots-mobile/' | relative_url }}). EPCM'99, the same group's design for SQL database access from disconnected mobile clients.
+- [Specification of Convergent Abstract Data Types for Autonomous Mobile Computing]({{ '/papers/convergent-abstract-data-types-mobile-computing/' | relative_url }}). Technical report 1997, with Francisco Moura, an early formulation of convergent data types whose replicas form a join semi-lattice under autonomous fork and join.
 - [Causality in Autonomous Mobile Systems]({{ '/papers/causality-autonomous-mobile-systems/' | relative_url }}). ERSADS 1999, an early time-stamping scheme for causality with fork (duplication) and join (combination) and no global identities.
 - [Improving Causality Logging in Mobile Computing Networks]({{ '/papers/improving-causality-logging-mobile-networks/' | relative_url }}). ACM MC2R 1998.
 - [Version Stamps — Decentralized Version Vectors]({{ '/papers/version-stamps/' | relative_url }}). ICDCS 2002, causality tracking for the same fork/join model.

@@ -57,6 +57,7 @@ Averaging-based aggregation algorithms let every node of a network estimate glob
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [A Study on Aggregation by Averaging Algorithms]({{ '/papers/study-aggregation-averaging-algorithms/' | relative_url }}). EuroSys 2007 poster abstract, with Paulo Jesus and Paulo Sérgio Almeida, the first comparison of push-sum, push-pull and DRG, which found that push-pull can lose mass under message-level interleaving.
 - [Fault-Tolerant Aggregation by Flow Updating]({{ '/papers/fault-tolerant-aggregation-flow-updating/' | relative_url }}). DAIS 2009, the same authors' fault-tolerant alternative to mass-conserving averaging.
 - [Flow Updating: Fault-Tolerant Aggregation for Dynamic Networks]({{ '/papers/flow-updating/' | relative_url }}). Journal of Parallel and Distributed Computing 2015, the extended Flow Updating work.
 - [A Survey of Distributed Data Aggregation Algorithms]({{ '/papers/survey-distributed-data-aggregation/' | relative_url }}). IEEE Communications Surveys & Tutorials 2015, which places averaging algorithms and their fault-tolerance issues in context.

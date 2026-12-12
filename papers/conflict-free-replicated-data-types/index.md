@@ -63,6 +63,7 @@ For a history of what became of the idea, see the report [The Long Convergence: 
 
 ## Related papers (Carlos Baquero and co-authors)
 
+- [Specification of Convergent Abstract Data Types for Autonomous Mobile Computing]({{ '/papers/convergent-abstract-data-types-mobile-computing/' | relative_url }}). Technical report 1997, with Francisco Moura, an early formulation of convergent data types whose replicas form a join semi-lattice under autonomous fork and join.
 - [Cache Merging as a Convergent Replicated State for Multi-Agent Latent Reasoning]({{ '/papers/cache-merging-convergent-latent-reasoning/' | relative_url }}). arXiv 2026, with Luís Brito, which applies state-based CRDTs to merging LLM agents' KV-cache state.
 - [SwiftCloud: Fault-Tolerant Geo-Replication Integrated all the Way to the Client Machine]({{ '/papers/swiftcloud-geo-replication-client-machine/' | relative_url }}). SRDS Workshops 2014, a CRDT-based store that geo-replicates to client machines.
 - [Delta State Replicated Data Types]({{ '/papers/delta-state-crdts/' | relative_url }}). State-based CRDTs that ship small deltas instead of full states.
